@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@import '@rimac-seguros/ride-system-tokens/dist/tailwind/v4/index.css';
+@import '@rimac-seguros/ride-system-tokens/dist/tailwind/v4/utilities.css';
+@import '@rimac-seguros/ride-system-tokens/dist/css/fonts/br-sonoma.css';
+
+@theme {
+  --breakpoint-xs: 360px;
+  --breakpoint-sm: 600px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-lg2: 1100px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1360px;
+  --breakpoint-3xl: 1440px;
+  --breakpoint-max-grid: 1553px;
+  --breakpoint-4xl: 1660px;
+  --breakpoint-5xl: 1920px;
+}
+
+body {
+  @apply text-ride-sys-color-text-extreme;
+}

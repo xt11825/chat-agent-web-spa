@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>chat-agent-web-spa</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="chat-container"></div>
+    <!-- Active for development -->
+    <!-- <script type="module">
+      import { init } from 'http://localhost:5173/src/main-dev.tsx';
+
+      init({
+        selector: '#chat-container',
+        open: true,
+        onClose: () => {
+          console.log('Chat widget closed');
+        },
+      });
+    </script> -->
+
+    <!-- Active for production build -->
+    <script src="./dist/chat-agent-widget.umd.js"></script>
+    <script>
+      window.ChatAgentWidget.init({
+        selector: '#chat-container',
+        open: true,
+        onClose: () => {
+          console.log('Chat widget closed');
+        },
+      });
+    </script>
+  </body>
+</html>
